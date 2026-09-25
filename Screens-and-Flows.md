@@ -5,10 +5,6 @@
 The reference design for every screen is in Figma:
 [AeroPass Mobile App Design](https://www.figma.com/make/C9YKg6t6Xf27tEQMFFuAlU/AeroPass-Mobile-App-Design?fullscreen=1&t=HrkW3tckKKaBBB2F-1&code-node-id=0-6).
 
-> The repository's README flags as a known limitation that the current visual design uses Material 3
-> defaults plus colors hand-picked from Figma screenshots — there is no generated design-token
-> source yet. See [[Known Limitations and Roadmap]].
-
 ## Implementation status by screen
 
 | # | Screen | Status | Spec |
